@@ -1,0 +1,21 @@
+"AppState"
+{
+	"appid"		"570"
+	"Universe"		"1"
+	"name"		"Dota 2"
+	"StateFlags"		"4"
+	"installdir"		"dota 2 beta"
+	"LastUpdated"		"1766000000"
+	"SizeOnDisk"		"42000000000"
+	"buildid"		"17000000"
+	"BytesToDownload"		"0"
+	"BytesDownloaded"		"0"
+	"InstalledDepots"
+	{
+		"381451"
+		{
+			"manifest"		"123456789"
+			"size"		"42000000000"
+		}
+	}
+}
