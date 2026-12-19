@@ -1,0 +1,21 @@
+"libraryfolders"
+{
+	"0"
+	{
+		"path"		"/home/user/.local/share/Steam"
+		"label"		""
+		"apps"
+		{
+			"570"		"42000000000"
+		}
+	}
+	"1"
+	{
+		"path"		"/games/SteamLibrary"
+		"label"		"Games"
+		"apps"
+		{
+			"730"		"35000000000"
+		}
+	}
+}
