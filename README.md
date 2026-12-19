@@ -1,5 +1,7 @@
 # Vapour
 
+> **Buy Vapour on Payhip — US$14.99, instant download:** https://payhip.com/b/lu3YH?utm_source=github&utm_medium=readme&utm_campaign=vapour
+
 **Steam itself, reimplemented in Rust. Lighter than Steam, obviously.**
 
 Vapour is a clean-room, native Rust Steam client core: your installed library,
